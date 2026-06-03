@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(node -e \"require\\('child_process'\\).execSync\\('node --version', {stdio:'inherit'}\\)\")",
+      "Bash(node -e \"const v=JSON.parse\\(require\\('fs'\\).readFileSync\\('c:/Users/dilshana/Documents/projects/Wavelength/node_modules/expo/package.json','utf8'\\)\\).version; console.log\\('expo installed:',v\\)\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
